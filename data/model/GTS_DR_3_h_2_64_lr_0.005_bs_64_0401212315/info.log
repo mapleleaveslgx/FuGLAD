@@ -1,0 +1,65 @@
+2023-04-01 21:23:15,387 - model.pytorch.supervisor - INFO - Log directory: data/model\GTS_DR_3_h_2_64_lr_0.005_bs_64_0401212315/    swat
+2023-04-01 21:23:15,442 - model.pytorch.supervisor - INFO - Model created
+2023-04-01 21:23:15,443 - model.pytorch.supervisor - INFO - Start training ...
+2023-04-01 21:23:15,443 - model.pytorch.supervisor - INFO - num_batches:668
+2023-04-01 21:23:16,832 - model.pytorch.supervisor - INFO - Total trainable parameters 1255507
+2023-04-01 21:23:27,366 - model.pytorch.supervisor - INFO - Epoch [0/30] (668) train_mae: 1.0172, val_mae: 0.9636,pre_losses: 0.0030
+2023-04-01 21:23:37,661 - model.pytorch.supervisor - INFO - Epoch [1/30] (1336) train_mae: 1.0159, val_mae: 0.9635,pre_losses: 0.0017
+2023-04-01 21:23:47,175 - model.pytorch.supervisor - INFO - Epoch [2/30] (2004) train_mae: 1.0159, val_mae: 0.9635,pre_losses: 0.0017
+2023-04-01 21:23:57,338 - model.pytorch.supervisor - INFO - Epoch [3/30] (2672) train_mae: 1.0159, val_mae: 0.9634,pre_losses: 0.0016
+2023-04-01 21:24:07,557 - model.pytorch.supervisor - INFO - Epoch [4/30] (3340) train_mae: 1.0158, val_mae: 0.9634,pre_losses: 0.0016
+2023-04-01 21:24:13,579 - model.pytorch.supervisor - INFO - Test: mae: 0.9997, mape: 5.7326, rmse: 0.2366
+2023-04-01 21:24:13,579 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:24:13,579 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:24:13,580 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:24:13,580 - model.pytorch.supervisor - INFO - Epoch [4/30] (3340) train_mae: 1.0158, test_mae: 0.9997, lr: 0.005000, 9.6s, 10.2s
+2023-04-01 21:24:23,872 - model.pytorch.supervisor - INFO - Epoch [5/30] (4008) train_mae: 1.0158, val_mae: 0.9634,pre_losses: 0.0016
+2023-04-01 21:24:34,103 - model.pytorch.supervisor - INFO - Epoch [6/30] (4676) train_mae: 1.0158, val_mae: 0.9633,pre_losses: 0.0015
+2023-04-01 21:24:44,362 - model.pytorch.supervisor - INFO - Epoch [7/30] (5344) train_mae: 1.0157, val_mae: 0.9632,pre_losses: 0.0015
+2023-04-01 21:24:54,432 - model.pytorch.supervisor - INFO - Epoch [8/30] (6012) train_mae: 1.0157, val_mae: 0.9632,pre_losses: 0.0015
+2023-04-01 21:25:04,112 - model.pytorch.supervisor - INFO - Epoch [9/30] (6680) train_mae: 1.0157, val_mae: 0.9632,pre_losses: 0.0014
+2023-04-01 21:25:09,787 - model.pytorch.supervisor - INFO - Test: mae: 1.0030, mape: 5.8458, rmse: 0.2469
+2023-04-01 21:25:09,787 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:25:09,787 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:25:09,787 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:25:09,787 - model.pytorch.supervisor - INFO - Epoch [9/30] (6680) train_mae: 1.0157, test_mae: 1.0030, lr: 0.005000, 9.0s, 9.7s
+2023-04-01 21:25:20,399 - model.pytorch.supervisor - INFO - Epoch [10/30] (7348) train_mae: 1.0157, val_mae: 0.9632,pre_losses: 0.0014
+2023-04-01 21:25:30,199 - model.pytorch.supervisor - INFO - Epoch [11/30] (8016) train_mae: 1.0156, val_mae: 0.9631,pre_losses: 0.0014
+2023-04-01 21:25:40,032 - model.pytorch.supervisor - INFO - Epoch [12/30] (8684) train_mae: 1.0156, val_mae: 0.9631,pre_losses: 0.0014
+2023-04-01 21:25:50,683 - model.pytorch.supervisor - INFO - Epoch [13/30] (9352) train_mae: 1.0156, val_mae: 0.9630,pre_losses: 0.0014
+2023-04-01 21:26:00,640 - model.pytorch.supervisor - INFO - Epoch [14/30] (10020) train_mae: 1.0156, val_mae: 0.9631,pre_losses: 0.0014
+2023-04-01 21:26:08,206 - model.pytorch.supervisor - INFO - Test: mae: 1.0194, mape: 8.6995, rmse: 0.2919
+2023-04-01 21:26:08,206 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:26:08,206 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:26:08,206 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:26:08,207 - model.pytorch.supervisor - INFO - Epoch [14/30] (10020) train_mae: 1.0156, test_mae: 1.0194, lr: 0.005000, 9.3s, 10.0s
+2023-04-01 21:26:27,543 - model.pytorch.supervisor - INFO - Epoch [15/30] (10688) train_mae: 1.0156, val_mae: 0.9630,pre_losses: 0.0014
+2023-04-01 21:26:47,045 - model.pytorch.supervisor - INFO - Epoch [16/30] (11356) train_mae: 1.0156, val_mae: 0.9630,pre_losses: 0.0014
+2023-04-01 21:27:02,751 - model.pytorch.supervisor - INFO - Epoch [17/30] (12024) train_mae: 1.0156, val_mae: 0.9630,pre_losses: 0.0014
+2023-04-01 21:27:12,518 - model.pytorch.supervisor - INFO - Epoch [18/30] (12692) train_mae: 1.0158, val_mae: 0.9630,pre_losses: 0.0015
+2023-04-01 21:27:22,696 - model.pytorch.supervisor - INFO - Epoch [19/30] (13360) train_mae: 1.0157, val_mae: 0.9630,pre_losses: 0.0014
+2023-04-01 21:27:28,625 - model.pytorch.supervisor - INFO - Test: mae: 1.0288, mape: 6.4295, rmse: 0.3156
+2023-04-01 21:27:28,625 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:27:28,625 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:27:28,625 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:27:28,625 - model.pytorch.supervisor - INFO - Epoch [19/30] (13360) train_mae: 1.0157, test_mae: 1.0288, lr: 0.000050, 9.6s, 10.2s
+2023-04-01 21:27:39,148 - model.pytorch.supervisor - INFO - Epoch [20/30] (14028) train_mae: 1.0157, val_mae: 0.9629,pre_losses: 0.0015
+2023-04-01 21:27:49,379 - model.pytorch.supervisor - INFO - Epoch [21/30] (14696) train_mae: 1.0157, val_mae: 0.9630,pre_losses: 0.0015
+2023-04-01 21:27:59,906 - model.pytorch.supervisor - INFO - Epoch [22/30] (15364) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0015
+2023-04-01 21:28:10,419 - model.pytorch.supervisor - INFO - Epoch [23/30] (16032) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0016
+2023-04-01 21:28:20,669 - model.pytorch.supervisor - INFO - Epoch [24/30] (16700) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0016
+2023-04-01 21:28:26,432 - model.pytorch.supervisor - INFO - Test: mae: 1.0299, mape: 7.3397, rmse: 0.3184
+2023-04-01 21:28:26,432 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:28:26,432 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:28:26,432 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:28:26,432 - model.pytorch.supervisor - INFO - Epoch [24/30] (16700) train_mae: 1.0158, test_mae: 1.0299, lr: 0.000500, 9.7s, 10.2s
+2023-04-01 21:28:35,611 - model.pytorch.supervisor - INFO - Epoch [25/30] (17368) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0016
+2023-04-01 21:28:46,118 - model.pytorch.supervisor - INFO - Epoch [26/30] (18036) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0016
+2023-04-01 21:28:56,109 - model.pytorch.supervisor - INFO - Epoch [27/30] (18704) train_mae: 1.0158, val_mae: 0.9629,pre_losses: 0.0016
+2023-04-01 21:29:05,484 - model.pytorch.supervisor - INFO - Epoch [28/30] (19372) train_mae: 1.0158, val_mae: 0.9628,pre_losses: 0.0016
+2023-04-01 21:29:20,040 - model.pytorch.supervisor - INFO - Epoch [29/30] (20040) train_mae: 1.0158, val_mae: 0.9628,pre_losses: 0.0016
+2023-04-01 21:29:25,869 - model.pytorch.supervisor - INFO - Test: mae: 1.0309, mape: 7.7657, rmse: 0.3208
+2023-04-01 21:29:25,869 - model.pytorch.supervisor - INFO - Horizon 15mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:29:25,869 - model.pytorch.supervisor - INFO - Horizon 30mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:29:25,869 - model.pytorch.supervisor - INFO - Horizon 60mins: mae: nan, mape: nan, rmse: nan
+2023-04-01 21:29:25,869 - model.pytorch.supervisor - INFO - Epoch [29/30] (20040) train_mae: 1.0158, test_mae: 1.0309, lr: 0.000005, 14.0s, 14.6s

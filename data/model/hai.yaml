@@ -1,0 +1,50 @@
+---
+base_dir: data/model
+log_level: INFO
+data:
+  batch_size: 64
+  dataset_dir: data/hai
+  test_batch_size: 64
+  val_batch_size: 64
+  dataset_name: hai
+
+model:
+  dim: 64
+  knn_k: 10
+  cl_decay_steps: 2000
+  filter_type: dual_random_walk
+  horizon: 2
+  input_dim: 1
+  l1_decay: 0
+  max_diffusion_step: 3
+  num_nodes: 59
+  num_rnn_layers: 1
+  output_dim: 1
+  rnn_units: 64
+  seq_len: 15
+  use_curriculum_learning: true
+  dim_fc: 15072
+  encode_hidden_dim: 3264
+  load_model_path:
+
+train:
+  base_lr: 0.005
+  dropout: 0
+  epoch: 0
+#  epochs: 30
+  epochs: 40
+  epsilon: 1.0e-3
+  global_step: 0
+  lr_decay_ratio: 0.1
+  wd: 0.0004
+  max_grad_norm: 5
+  max_to_keep: 100
+  min_learning_rate: 2.0e-06
+  optimizer: adam
+  patience: 100
+  steps: [20, 30, 40]
+  test_every_n_epochs: 5
+  knn_k: 10
+  epoch_use_regularization: 200
+  num_sample: 10
+  save_path:
